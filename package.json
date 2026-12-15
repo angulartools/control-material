@@ -1,26 +1,29 @@
 {
   "name": "@angulartoolsdr/control-material",
-  "version": "22.2.6",
+  "version": "22.3.0",
   "peerDependencies": {
-    "@angular/common": "22.2.6",
-    "@angular/core": "22.2.6",
-    "@angular/forms": "22.2.6",
-    "@angular/material": "22.2.7",
+    "@angular/common": "22.3.0",
+    "@angular/core": "22.3.0",
+    "@angular/forms": "22.3.0",
+    "@angular/material": "22.3.0",
+    "@angulartoolsdr/shared-utils": "22.3.0",
+    "@angulartoolsdr/translation": "22.3.0",
     "@fortawesome/angular-fontawesome": "5.1.0",
     "@fortawesome/fontawesome-svg-core": "7.3.1",
-    "@iplab/ngx-color-picker": "22.1.1",
-    "@ngx-mce/datetime-picker": "22.3.1",
+    "@iplab/ngx-color-picker": "22.1.2",
+    "@ngx-mce/datetime-picker": "22.3.2",
     "angular-imask": "^7.6.1",
-    "libphonenumber-js": "1.13.16"
+    "libphonenumber-js": "1.13.17"
   },
   "dependencies": {
-    "@angulartoolsdr/shared-utils": "22.2.6",
-    "@angulartoolsdr/translation": "22.2.6",
     "moment-timezone": "0.6.6"
   },
   "devDependencies": {
     "@fortawesome/free-regular-svg-icons": "7.3.1",
     "@fortawesome/free-solid-svg-icons": "7.3.1"
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/public-api.ts"
+  }
 }
