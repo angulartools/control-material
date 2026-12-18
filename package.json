@@ -1,19 +1,19 @@
 {
   "name": "@angulartoolsdr/control-material",
-  "version": "22.3.0",
+  "version": "22.3.4",
   "peerDependencies": {
-    "@angular/common": "22.3.0",
-    "@angular/core": "22.3.0",
-    "@angular/forms": "22.3.0",
-    "@angular/material": "22.3.0",
-    "@angulartoolsdr/shared-utils": "22.3.0",
-    "@angulartoolsdr/translation": "22.3.0",
+    "@angular/common": "22.3.4",
+    "@angular/core": "22.3.4",
+    "@angular/forms": "22.3.4",
+    "@angular/material": "22.3.4",
+    "@angulartoolsdr/shared-utils": "22.3.4",
+    "@angulartoolsdr/translation": "22.3.4",
     "@fortawesome/angular-fontawesome": "5.1.0",
     "@fortawesome/fontawesome-svg-core": "7.3.1",
     "@iplab/ngx-color-picker": "22.1.2",
-    "@ngx-mce/datetime-picker": "22.3.2",
+    "@ngx-mce/datetime-picker": "22.3.6",
     "angular-imask": "^7.6.1",
-    "libphonenumber-js": "1.13.17"
+    "libphonenumber-js": "1.13.19"
   },
   "dependencies": {
     "moment-timezone": "0.6.6"
